@@ -1,0 +1,17 @@
+# Python virtual environment & bytecode
+.venv/
+__pycache__/
+*.py[cod]
+
+# Compiled C binaries & build artifacts
+payloads/bin/
+*.o
+*.out
+
+# Local runtime telemetry & databases
+data/*.db
+data/*.log
+data/*.json
+
+# OS & editor clutter
+.DS_Store
